@@ -15,7 +15,7 @@
 
 头文件应避免二次包含：
 ```
-ifudef BAR_H
+ifndef BAR_H
 #define BAR_H
 int func(void) { return 1; }
 #endif
